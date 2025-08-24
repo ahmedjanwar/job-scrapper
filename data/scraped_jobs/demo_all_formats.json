@@ -1,0 +1,402 @@
+[
+  {
+    "title": "QA Engineer",
+    "company": "Cloud Corp",
+    "location": "New York, NY",
+    "description": "Exciting opportunity for a QA Engineer at Cloud Corp. Join our dynamic team and work on cutting-edge projects.",
+    "salary": "$191K - $212K",
+    "job_type": "Internship",
+    "experience_level": "Principal",
+    "skills": [
+      "Python",
+      "JavaScript",
+      "SQL",
+      "Git",
+      "AWS"
+    ],
+    "posted_date": "2025-08-06T12:23:51.615763",
+    "application_url": "https://example.com/jobs/1",
+    "source": "LinkedIn",
+    "scraped_at": "2025-08-24T12:23:51.615773"
+  },
+  {
+    "title": "Data Engineer",
+    "company": "Future Systems",
+    "location": "Chicago, IL",
+    "description": "Exciting opportunity for a Data Engineer at Future Systems. Join our dynamic team and work on cutting-edge projects.",
+    "salary": "$123K - $253K",
+    "job_type": "Part-time",
+    "experience_level": "Lead",
+    "skills": [
+      "Python",
+      "JavaScript",
+      "SQL",
+      "Git",
+      "AWS"
+    ],
+    "posted_date": "2025-08-17T12:23:51.615776",
+    "application_url": "https://example.com/jobs/2",
+    "source": "LinkedIn",
+    "scraped_at": "2025-08-24T12:23:51.615781"
+  },
+  {
+    "title": "Product Manager",
+    "company": "Cloud Corp",
+    "location": "San Francisco, CA",
+    "description": "Exciting opportunity for a Product Manager at Cloud Corp. Join our dynamic team and work on cutting-edge projects.",
+    "salary": "$142K - $251K",
+    "job_type": "Part-time",
+    "experience_level": "Senior",
+    "skills": [
+      "Python",
+      "JavaScript",
+      "SQL",
+      "Git",
+      "AWS"
+    ],
+    "posted_date": "2025-08-19T12:23:51.615784",
+    "application_url": "https://example.com/jobs/3",
+    "source": "Indeed",
+    "scraped_at": "2025-08-24T12:23:51.615788"
+  },
+  {
+    "title": "Software Engineer",
+    "company": "Digital Solutions",
+    "location": "New York, NY",
+    "description": "Exciting opportunity for a Software Engineer at Digital Solutions. Join our dynamic team and work on cutting-edge projects.",
+    "salary": "$191K - $107K",
+    "job_type": "Internship",
+    "experience_level": "Entry Level",
+    "skills": [
+      "Python",
+      "JavaScript",
+      "SQL",
+      "Git",
+      "AWS"
+    ],
+    "posted_date": "2025-08-12T12:23:51.615791",
+    "application_url": "https://example.com/jobs/4",
+    "source": "Indeed",
+    "scraped_at": "2025-08-24T12:23:51.615795"
+  },
+  {
+    "title": "DevOps Engineer",
+    "company": "Cloud Corp",
+    "location": "Denver, CO",
+    "description": "Exciting opportunity for a DevOps Engineer at Cloud Corp. Join our dynamic team and work on cutting-edge projects.",
+    "salary": "$94K - $90K",
+    "job_type": "Contract",
+    "experience_level": "Senior",
+    "skills": [
+      "Python",
+      "JavaScript",
+      "SQL",
+      "Git",
+      "AWS"
+    ],
+    "posted_date": "2025-07-30T12:23:51.615798",
+    "application_url": "https://example.com/jobs/5",
+    "source": "LinkedIn",
+    "scraped_at": "2025-08-24T12:23:51.615802"
+  },
+  {
+    "title": "UX Designer",
+    "company": "Cloud Corp",
+    "location": "New York, NY",
+    "description": "Exciting opportunity for a UX Designer at Cloud Corp. Join our dynamic team and work on cutting-edge projects.",
+    "salary": "$79K - $288K",
+    "job_type": "Freelance",
+    "experience_level": "Principal",
+    "skills": [
+      "Python",
+      "JavaScript",
+      "SQL",
+      "Git",
+      "AWS"
+    ],
+    "posted_date": "2025-08-21T12:23:51.615805",
+    "application_url": "https://example.com/jobs/6",
+    "source": "Indeed",
+    "scraped_at": "2025-08-24T12:23:51.615808"
+  },
+  {
+    "title": "Backend Developer",
+    "company": "DataFlow Inc",
+    "location": "Austin, TX",
+    "description": "Exciting opportunity for a Backend Developer at DataFlow Inc. Join our dynamic team and work on cutting-edge projects.",
+    "salary": "$80K - $264K",
+    "job_type": "Contract",
+    "experience_level": "Principal",
+    "skills": [
+      "Python",
+      "JavaScript",
+      "SQL",
+      "Git",
+      "AWS"
+    ],
+    "posted_date": "2025-08-16T12:23:51.615811",
+    "application_url": "https://example.com/jobs/7",
+    "source": "Glassdoor",
+    "scraped_at": "2025-08-24T12:23:51.615815"
+  },
+  {
+    "title": "Data Engineer",
+    "company": "DataFlow Inc",
+    "location": "San Francisco, CA",
+    "description": "Exciting opportunity for a Data Engineer at DataFlow Inc. Join our dynamic team and work on cutting-edge projects.",
+    "salary": "$78K - $300K",
+    "job_type": "Freelance",
+    "experience_level": "Lead",
+    "skills": [
+      "Python",
+      "JavaScript",
+      "SQL",
+      "Git",
+      "AWS"
+    ],
+    "posted_date": "2025-08-10T12:23:51.615818",
+    "application_url": "https://example.com/jobs/8",
+    "source": "LinkedIn",
+    "scraped_at": "2025-08-24T12:23:51.615822"
+  },
+  {
+    "title": "Product Manager",
+    "company": "Future Systems",
+    "location": "New York, NY",
+    "description": "Exciting opportunity for a Product Manager at Future Systems. Join our dynamic team and work on cutting-edge projects.",
+    "salary": "$78K - $248K",
+    "job_type": "Full-time",
+    "experience_level": "Lead",
+    "skills": [
+      "Python",
+      "JavaScript",
+      "SQL",
+      "Git",
+      "AWS"
+    ],
+    "posted_date": "2025-08-07T12:23:51.615825",
+    "application_url": "https://example.com/jobs/9",
+    "source": "Glassdoor",
+    "scraped_at": "2025-08-24T12:23:51.615828"
+  },
+  {
+    "title": "UX Designer",
+    "company": "Cloud Corp",
+    "location": "Austin, TX",
+    "description": "Exciting opportunity for a UX Designer at Cloud Corp. Join our dynamic team and work on cutting-edge projects.",
+    "salary": "$61K - $165K",
+    "job_type": "Full-time",
+    "experience_level": "Lead",
+    "skills": [
+      "Python",
+      "JavaScript",
+      "SQL",
+      "Git",
+      "AWS"
+    ],
+    "posted_date": "2025-08-06T12:23:51.615831",
+    "application_url": "https://example.com/jobs/10",
+    "source": "LinkedIn",
+    "scraped_at": "2025-08-24T12:23:51.615835"
+  },
+  {
+    "title": "DevOps Engineer",
+    "company": "AI Innovations",
+    "location": "Chicago, IL",
+    "description": "Exciting opportunity for a DevOps Engineer at AI Innovations. Join our dynamic team and work on cutting-edge projects.",
+    "salary": "$146K - $92K",
+    "job_type": "Freelance",
+    "experience_level": "Lead",
+    "skills": [
+      "Python",
+      "JavaScript",
+      "SQL",
+      "Git",
+      "AWS"
+    ],
+    "posted_date": "2025-07-29T12:23:51.615838",
+    "application_url": "https://example.com/jobs/11",
+    "source": "Indeed",
+    "scraped_at": "2025-08-24T12:23:51.615842"
+  },
+  {
+    "title": "DevOps Engineer",
+    "company": "Innovation Labs",
+    "location": "Remote",
+    "description": "Exciting opportunity for a DevOps Engineer at Innovation Labs. Join our dynamic team and work on cutting-edge projects.",
+    "salary": "$128K - $206K",
+    "job_type": "Freelance",
+    "experience_level": "Principal",
+    "skills": [
+      "Python",
+      "JavaScript",
+      "SQL",
+      "Git",
+      "AWS"
+    ],
+    "posted_date": "2025-08-16T12:23:51.615844",
+    "application_url": "https://example.com/jobs/12",
+    "source": "LinkedIn",
+    "scraped_at": "2025-08-24T12:23:51.615848"
+  },
+  {
+    "title": "Machine Learning Engineer",
+    "company": "Smart Tech",
+    "location": "Seattle, WA",
+    "description": "Exciting opportunity for a Machine Learning Engineer at Smart Tech. Join our dynamic team and work on cutting-edge projects.",
+    "salary": "$68K - $222K",
+    "job_type": "Freelance",
+    "experience_level": "Entry Level",
+    "skills": [
+      "Python",
+      "JavaScript",
+      "SQL",
+      "Git",
+      "AWS"
+    ],
+    "posted_date": "2025-08-08T12:23:51.615851",
+    "application_url": "https://example.com/jobs/13",
+    "source": "Indeed",
+    "scraped_at": "2025-08-24T12:23:51.615855"
+  },
+  {
+    "title": "Full Stack Developer",
+    "company": "Digital Solutions",
+    "location": "New York, NY",
+    "description": "Exciting opportunity for a Full Stack Developer at Digital Solutions. Join our dynamic team and work on cutting-edge projects.",
+    "salary": "$163K - $217K",
+    "job_type": "Contract",
+    "experience_level": "Mid Level",
+    "skills": [
+      "Python",
+      "JavaScript",
+      "SQL",
+      "Git",
+      "AWS"
+    ],
+    "posted_date": "2025-08-22T12:23:51.615857",
+    "application_url": "https://example.com/jobs/14",
+    "source": "Indeed",
+    "scraped_at": "2025-08-24T12:23:51.615861"
+  },
+  {
+    "title": "Python Developer",
+    "company": "Cloud Corp",
+    "location": "Chicago, IL",
+    "description": "Exciting opportunity for a Python Developer at Cloud Corp. Join our dynamic team and work on cutting-edge projects.",
+    "salary": "$79K - $100K",
+    "job_type": "Part-time",
+    "experience_level": "Mid Level",
+    "skills": [
+      "Python",
+      "JavaScript",
+      "SQL",
+      "Git",
+      "AWS"
+    ],
+    "posted_date": "2025-07-31T12:23:51.615864",
+    "application_url": "https://example.com/jobs/15",
+    "source": "LinkedIn",
+    "scraped_at": "2025-08-24T12:23:51.615867"
+  },
+  {
+    "title": "UX Designer",
+    "company": "DataFlow Inc",
+    "location": "Denver, CO",
+    "description": "Exciting opportunity for a UX Designer at DataFlow Inc. Join our dynamic team and work on cutting-edge projects.",
+    "salary": "$85K - $120K",
+    "job_type": "Freelance",
+    "experience_level": "Principal",
+    "skills": [
+      "Python",
+      "JavaScript",
+      "SQL",
+      "Git",
+      "AWS"
+    ],
+    "posted_date": "2025-08-04T12:23:51.615870",
+    "application_url": "https://example.com/jobs/16",
+    "source": "Glassdoor",
+    "scraped_at": "2025-08-24T12:23:51.615874"
+  },
+  {
+    "title": "Backend Developer",
+    "company": "TechCorp",
+    "location": "Remote",
+    "description": "Exciting opportunity for a Backend Developer at TechCorp. Join our dynamic team and work on cutting-edge projects.",
+    "salary": "$143K - $291K",
+    "job_type": "Contract",
+    "experience_level": "Senior",
+    "skills": [
+      "Python",
+      "JavaScript",
+      "SQL",
+      "Git",
+      "AWS"
+    ],
+    "posted_date": "2025-08-03T12:23:51.615877",
+    "application_url": "https://example.com/jobs/17",
+    "source": "Glassdoor",
+    "scraped_at": "2025-08-24T12:23:51.615881"
+  },
+  {
+    "title": "DevOps Engineer",
+    "company": "DataFlow Inc",
+    "location": "Austin, TX",
+    "description": "Exciting opportunity for a DevOps Engineer at DataFlow Inc. Join our dynamic team and work on cutting-edge projects.",
+    "salary": "$151K - $236K",
+    "job_type": "Contract",
+    "experience_level": "Principal",
+    "skills": [
+      "Python",
+      "JavaScript",
+      "SQL",
+      "Git",
+      "AWS"
+    ],
+    "posted_date": "2025-08-24T12:23:51.615884",
+    "application_url": "https://example.com/jobs/18",
+    "source": "Indeed",
+    "scraped_at": "2025-08-24T12:23:51.615887"
+  },
+  {
+    "title": "Product Manager",
+    "company": "Smart Tech",
+    "location": "New York, NY",
+    "description": "Exciting opportunity for a Product Manager at Smart Tech. Join our dynamic team and work on cutting-edge projects.",
+    "salary": "$179K - $266K",
+    "job_type": "Part-time",
+    "experience_level": "Lead",
+    "skills": [
+      "Python",
+      "JavaScript",
+      "SQL",
+      "Git",
+      "AWS"
+    ],
+    "posted_date": "2025-07-25T12:23:51.615890",
+    "application_url": "https://example.com/jobs/19",
+    "source": "Indeed",
+    "scraped_at": "2025-08-24T12:23:51.615894"
+  },
+  {
+    "title": "UX Designer",
+    "company": "Future Systems",
+    "location": "Chicago, IL",
+    "description": "Exciting opportunity for a UX Designer at Future Systems. Join our dynamic team and work on cutting-edge projects.",
+    "salary": "$63K - $105K",
+    "job_type": "Freelance",
+    "experience_level": "Principal",
+    "skills": [
+      "Python",
+      "JavaScript",
+      "SQL",
+      "Git",
+      "AWS"
+    ],
+    "posted_date": "2025-08-17T12:23:51.615897",
+    "application_url": "https://example.com/jobs/20",
+    "source": "LinkedIn",
+    "scraped_at": "2025-08-24T12:23:51.615900"
+  }
+]

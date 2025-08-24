@@ -1,0 +1,18 @@
+scrapers:
+  indeed:
+    base_url: "https://www.indeed.com"
+    rate_limit: 1
+    max_pages: 10
+  
+  linkedin:
+    base_url: "https://www.linkedin.com/jobs"
+    rate_limit: 0.5
+    max_pages: 5
+
+export:
+  default_format: "csv"
+  output_directory: "data/scraped_jobs"
+  
+logging:
+  level: "INFO"
+  file: "logs/scraper.log" 
